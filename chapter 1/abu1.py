@@ -7,4 +7,4 @@ number = 5
 #  print(f"{number} x {i} = {number * i}")
 # for i in range(1, 11):
 #  print(f"5 x {i} = {5*i}")
- 
+print("abuzer")
